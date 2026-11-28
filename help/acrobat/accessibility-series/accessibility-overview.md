@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # アクセシビリティシリーズの概要
 
-アクセシブルなPDFファイルを作成する方法について説明します。 このシリーズのTutorialsは、タグ付けの基本からフォームの操作まで多岐にわたります。 このシリーズは、Experience Leagueで[コースフォーマット](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials)で利用できるようになりました。
+アクセシブルなPDFファイルを作成する方法について説明します。 このシリーズのTutorialsは、タグ付けの基本からフォームの操作まで多岐にわたります。 このシリーズは、Experience Leagueで[コースフォーマット](https://experienceleague.adobe.com/ja/courses/acr-pdf-accessibility-essentials)で利用できるようになりました。
 
 ## 新機能
 
