@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 16e9e75c155262868c06ed67573c26b6cd3e30e1
 workflow-type: tm+mt
-source-wordcount: 901
-ht-degree: 1%
-
+source-wordcount: '901'
+ht-degree: 3%
 ---
-
 # Acrobatチュートリアル
 
 Adobe Document CloudソリューションであるAdobe Acrobatは、PDFの変換、編集、共有、署名により、ビジネスを継続して進めることができます。 ここでは、初心者と上級者の両方にAdobe Acrobatの最新の状態にすばやく移行できるように設計された、幅広い学習体験を見つけることができます。
@@ -157,7 +155,7 @@ Adobe Document CloudソリューションであるAdobe Acrobatは、PDFの変�
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/ja/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" title="はじめに">Acrobat Studioのアナライザー</a>
                     </p>
-                    <p class="is-size-6">Acrobat StudioのAnalyzerを使用して、大量のドキュメントから構造化された引用付きデータを取得する方法について説明します。</p>
+                    <p class="is-size-6">Acrobat Studio の Analyzer を使用して、大量の文書から構造化された引用付きデータを抽出する方法を学ぶ</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/ja/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">探索</span>
