@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## ヒント #3 - デジタルドキュメントの保護（1:23）
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509522?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 [ヒント #4 に移動 – フォームと署名の操作](work-with-forms-and-signatures.md)

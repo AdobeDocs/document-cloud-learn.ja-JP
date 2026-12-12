@@ -19,6 +19,6 @@ ht-degree: 7%
 
 ## ヒント #4 - フォームと署名の操作（7:03）
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509602?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 [ヒント #5 - モバイルでスキャンと編集に移動](scan-and-edit-on-mobile.md)

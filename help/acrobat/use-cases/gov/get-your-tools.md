@@ -19,6 +19,6 @@ ht-degree: 0%
 
 ## ヒント #1 - ツールを入手（2:59）
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509630?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 [ヒント #2 に移動 – ドキュメントでの共同作業](collaborate-on-documents.md)
