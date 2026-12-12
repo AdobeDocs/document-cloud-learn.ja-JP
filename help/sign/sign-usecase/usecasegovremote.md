@@ -30,7 +30,7 @@ ht-degree: 0%
 
 電子サインおよびWeb会議を一緒に使用して、審査員からの令状の要求と保護にかかる時間を短縮できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509540?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 リモートの令状リクエストの手順を示すPDFレシピをダウンロードするか、開きます。
 

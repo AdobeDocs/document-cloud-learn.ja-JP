@@ -17,4 +17,4 @@ ht-degree: 0%
 
 Acrobatとその関連モバイルアプリのツールを入手して使用し、どこからでも作業する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509684?captions=jpn&quality=12&learn=on&hidetitle=true)

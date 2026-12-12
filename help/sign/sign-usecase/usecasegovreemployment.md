@@ -16,7 +16,7 @@ ht-degree: 0%
 
 市民が数日で使用可能なオールデジタルの申請用紙に従わずに、必要な支援を受けられるように支援します。 印刷したり、郵送したりすることなく、**および**&#x200B;に署名できるオンラインwebフォームを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/33809?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509549?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 再就職支援の手順を示すPDFレシピをダウンロードするか、開きます。
 

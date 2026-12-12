@@ -16,7 +16,7 @@ ht-degree: 0%
 
 助成金、ローン、および税金の繰延リクエストフォームへのセルフサービスアクセスを提供することで、企業を迅速に支援します。 印刷したり、郵送したりすることなく、**および**&#x200B;に署名できるオンラインwebフォームを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/33810?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509585?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ビジネス助成金およびローンのステップバイステップのPDFレシピをダウンロードするか、開きます。
 

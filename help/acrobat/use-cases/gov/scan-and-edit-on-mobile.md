@@ -20,4 +20,4 @@ Adobe ScanとAcrobat Readerのモバイルアプリを使用して、どこか�
 
 ## ヒント #5 - モバイルでスキャンして編集（1:43）
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509485?captions=jpn&quality=12&learn=on&hidetitle=true)

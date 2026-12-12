@@ -20,6 +20,6 @@ ht-degree: 0%
 
 ## ヒント#2 – ドキュメントでの共同作業(2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509488?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 [ヒント#3 - Protectデジタルドキュメントに移動します](protect-digital-documents.md)
